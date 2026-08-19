@@ -1,0 +1,47 @@
+\doxysection{Event.\+h}
+\hypertarget{_event_8h_source}{}\label{_event_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}Date.h"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00012\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_event_a20b8944b5970845c4627690f36110314}{Event}}\ \{}
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keyword}{private}:\ }
+\DoxyCodeLine{00014\ \ \ \ \ \doxymbox{\hyperlink{class_date}{Date}}\ date;\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{int}\ heure;\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keywordtype}{int}\ minute;\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{int}\ priorite;\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{string}\ titre;\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordtype}{string}\ description;\ \ }
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00031\ \ \ \ \ \doxymbox{\hyperlink{class_event_a20b8944b5970845c4627690f36110314}{Event}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_date}{Date}}\&\ d\ =\ \doxymbox{\hyperlink{class_date}{Date}}(),\ \textcolor{keywordtype}{int}\ h\ =\ 9,\ \textcolor{keywordtype}{int}\ m\ =\ 0,\ \textcolor{keywordtype}{int}\ p\ =\ 2,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ t\ =\ \textcolor{stringliteral}{"{}Nouvel\ evenement"{}},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ desc\ =\ \textcolor{stringliteral}{"{}\ "{}});}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00034\ \ \ \ \ \doxymbox{\hyperlink{class_event_a20b8944b5970845c4627690f36110314}{Event}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_event_a20b8944b5970845c4627690f36110314}{Event}}\&\ other);}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00037\ \ \ \ \ \doxymbox{\hyperlink{class_event_a20b8944b5970845c4627690f36110314}{Event}}\&\ \doxymbox{\hyperlink{class_event_a9217ebb8c51ef2a51b43edadab519aa6}{operator=}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_event_a20b8944b5970845c4627690f36110314}{Event}}\&\ other);}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{comment}{//\ Opérateurs\ relationnels\ utilisés\ pour\ le\ tri}}
+\DoxyCodeLine{00040\ \ \ \ \ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_event_a2f35d5b264abc38977c9b3150f0eaff5}{operator<}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_event_a20b8944b5970845c4627690f36110314}{Event}}\&\ other)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00043\ \ \ \ \ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_event_a21077c25af7796f3ffccf04f7aa4b16f}{operator>}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_event_a20b8944b5970845c4627690f36110314}{Event}}\&\ other)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00046\ \ \ \ \ }
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_event_a82c0c3bf9125bf3e59104171242930ae}{operator==}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_event_a20b8944b5970845c4627690f36110314}{Event}}\&\ other)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{comment}{//\ Getters}}
+\DoxyCodeLine{00051\ \ \ \ \ \doxymbox{\hyperlink{class_date}{Date}}\ \doxymbox{\hyperlink{class_event_afb982ea390aa61ed05bd3c5e544071e1}{getDate}}()\ \textcolor{keyword}{const};\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_event_a10a28780342b281146f72aa5ad4917aa}{getHeure}}()\ \textcolor{keyword}{const};\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_event_af255cd94ed20da897661d36d45b4d0c7}{getMinute}}()\ \textcolor{keyword}{const};\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_event_a134d3da92cc2ee4a9d38cace5c19ec24}{getPriorite}}()\ \textcolor{keyword}{const};\ \ \ \ \ \ \ }
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keywordtype}{string}\ \doxymbox{\hyperlink{class_event_a16a82a4ecfa283c0172fdd8d7d07d031}{getTitre}}()\ \textcolor{keyword}{const};\ \ \ \ \ \ \ }
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keywordtype}{string}\ \doxymbox{\hyperlink{class_event_a2d594c3ab8b454676e4537b9f8ba9a12}{getDescription}}()\ \textcolor{keyword}{const};\ }
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_event_aad33af72f0bf39c2ff25ec74eeec55a4}{afficher}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00060\ \ \ \ \ }
+\DoxyCodeLine{00062\ \ \ \ \ \doxymbox{\hyperlink{class_event_a7704ec01ce91e673885792054214b3d2}{\string~Event}}();}
+\DoxyCodeLine{00063\ \};}
+
+\end{DoxyCode}

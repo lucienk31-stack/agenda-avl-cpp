@@ -1,0 +1,114 @@
+\doxysection{AVLTree Class Reference}
+\hypertarget{class_a_v_l_tree}{}\label{class_a_v_l_tree}\index{AVLTree@{AVLTree}}
+
+
+Structure de données de type Arbre AVL (Binaire de Recherche Auto-\/\+Equilibré). Il permet une insertion, suppression et recherche extrêmement rapides en O(log N).  
+
+
+
+
+{\ttfamily \+\#include $<$AVLTree.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_a_v_l_tree_a0915d328ebed07e11087692f17d80827}\label{class_a_v_l_tree_a0915d328ebed07e11087692f17d80827} 
+{\bfseries AVLTree} ()
+\begin{DoxyCompactList}\small\item\em Initialise un arbre vide. \end{DoxyCompactList}\item 
+\Hypertarget{class_a_v_l_tree_af4a1d1be1b6301ba59c6e101c6efc6ba}\label{class_a_v_l_tree_af4a1d1be1b6301ba59c6e101c6efc6ba} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+AVLTree} ()
+\begin{DoxyCompactList}\small\item\em Détruit l\textquotesingle{}arbre complet récursivement et libère la mémoire. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_a_v_l_tree_a7cac08ba868635667822af736da6f645}{ajouter}} (const \doxymbox{\hyperlink{class_event}{Event}} \&e)
+\begin{DoxyCompactList}\small\item\em Insère un événement dans l\textquotesingle{}arbre tout en préservant son équilibrage. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_a_v_l_tree_aa2c4ffcf323ebda556cf44fbdb81ccc9}{supprimer}} (const \doxymbox{\hyperlink{class_event}{Event}} \&e)
+\begin{DoxyCompactList}\small\item\em Supprime un événement de l\textquotesingle{}arbre et le rééquilibre si nécessaire. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_a_v_l_tree_a10ea7b43089d8b8beb287e2046955e78}{rechercher\+Par\+Date}} (const \doxymbox{\hyperlink{class_date}{Date}} \&d) const
+\begin{DoxyCompactList}\small\item\em Recherche un événement par sa date complète et l\textquotesingle{}affiche s\textquotesingle{}il existe. \end{DoxyCompactList}\item 
+\Hypertarget{class_a_v_l_tree_a0ca7c4fbbf10ee8660897e0a6076ac1b}\label{class_a_v_l_tree_a0ca7c4fbbf10ee8660897e0a6076ac1b} 
+void {\bfseries afficher\+Tous} () const
+\begin{DoxyCompactList}\small\item\em Affiche tous les événements de l\textquotesingle{}arbre dans l\textquotesingle{}ordre croissant (parcours infixe). \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_a_v_l_tree_a1d7a71f4ef4a8dc6d6956e2c264ab416}{est\+Vide}} () const
+\item 
+vector$<$ \doxymbox{\hyperlink{class_event}{Event}} $>$ \doxymbox{\hyperlink{class_a_v_l_tree_a9b480ad20def41a55a5fcbc2b6de0a01}{to\+Vector}} () const
+\begin{DoxyCompactList}\small\item\em Convertit l\textquotesingle{}arbre en vecteur en utilisant un parcours infixe (trié). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Structure de données de type Arbre AVL (Binaire de Recherche Auto-\/\+Equilibré). Il permet une insertion, suppression et recherche extrêmement rapides en O(log N). 
+
+\label{doc-func-members}
+\Hypertarget{class_a_v_l_tree_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_a_v_l_tree_a7cac08ba868635667822af736da6f645}\index{AVLTree@{AVLTree}!ajouter@{ajouter}}
+\index{ajouter@{ajouter}!AVLTree@{AVLTree}}
+\doxysubsubsection{\texorpdfstring{ajouter()}{ajouter()}}
+{\footnotesize\ttfamily \label{class_a_v_l_tree_a7cac08ba868635667822af736da6f645} 
+void AVLTree::\+ajouter (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_event}{Event}} \&}]{e}{}\end{DoxyParamCaption})}
+
+
+
+Insère un événement dans l\textquotesingle{}arbre tout en préservant son équilibrage. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em e} & L\textquotesingle{}événement à ajouter. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_a_v_l_tree_a1d7a71f4ef4a8dc6d6956e2c264ab416}\index{AVLTree@{AVLTree}!estVide@{estVide}}
+\index{estVide@{estVide}!AVLTree@{AVLTree}}
+\doxysubsubsection{\texorpdfstring{estVide()}{estVide()}}
+{\footnotesize\ttfamily \label{class_a_v_l_tree_a1d7a71f4ef4a8dc6d6956e2c264ab416} 
+bool AVLTree::\+est\+Vide (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+true si l\textquotesingle{}arbre est vide, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{class_a_v_l_tree_a10ea7b43089d8b8beb287e2046955e78}\index{AVLTree@{AVLTree}!rechercherParDate@{rechercherParDate}}
+\index{rechercherParDate@{rechercherParDate}!AVLTree@{AVLTree}}
+\doxysubsubsection{\texorpdfstring{rechercherParDate()}{rechercherParDate()}}
+{\footnotesize\ttfamily \label{class_a_v_l_tree_a10ea7b43089d8b8beb287e2046955e78} 
+void AVLTree::\+rechercher\+Par\+Date (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_date}{Date}} \&}]{d}{}\end{DoxyParamCaption}) const}
+
+
+
+Recherche un événement par sa date complète et l\textquotesingle{}affiche s\textquotesingle{}il existe. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em d} & Objet \doxylink{class_date}{Date} recherché. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_a_v_l_tree_aa2c4ffcf323ebda556cf44fbdb81ccc9}\index{AVLTree@{AVLTree}!supprimer@{supprimer}}
+\index{supprimer@{supprimer}!AVLTree@{AVLTree}}
+\doxysubsubsection{\texorpdfstring{supprimer()}{supprimer()}}
+{\footnotesize\ttfamily \label{class_a_v_l_tree_aa2c4ffcf323ebda556cf44fbdb81ccc9} 
+void AVLTree::\+supprimer (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_event}{Event}} \&}]{e}{}\end{DoxyParamCaption})}
+
+
+
+Supprime un événement de l\textquotesingle{}arbre et le rééquilibre si nécessaire. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em e} & L\textquotesingle{}événement à supprimer. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_a_v_l_tree_a9b480ad20def41a55a5fcbc2b6de0a01}\index{AVLTree@{AVLTree}!toVector@{toVector}}
+\index{toVector@{toVector}!AVLTree@{AVLTree}}
+\doxysubsubsection{\texorpdfstring{toVector()}{toVector()}}
+{\footnotesize\ttfamily \label{class_a_v_l_tree_a9b480ad20def41a55a5fcbc2b6de0a01} 
+std::\+vector$<$ \doxymbox{\hyperlink{class_event}{Event}} $>$ AVLTree::\+to\+Vector (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Convertit l\textquotesingle{}arbre en vecteur en utilisant un parcours infixe (trié). 
+
+\begin{DoxyReturn}{Returns}
+Un std::\+vector contenant les événements dans l\textquotesingle{}ordre. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+AVLTree.\+h\item 
+AVLTree.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,53 @@
+\doxysection{AVLTree.\+h}
+\hypertarget{_a_v_l_tree_8h_source}{}\label{_a_v_l_tree_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}Event.h"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_a_v_l_node_ac1c866ead4203e1dc2a8d00ad6a84d31}{AVLNode}}\ \{}
+\DoxyCodeLine{00012\ \ \ \ \ \doxymbox{\hyperlink{class_event}{Event}}\ \doxymbox{\hyperlink{struct_a_v_l_node_abc98380808ce557bee6943bafc3c60f8}{event}};\ \ \ \ }
+\DoxyCodeLine{00013\ \ \ \ \ \doxymbox{\hyperlink{struct_a_v_l_node_ac1c866ead4203e1dc2a8d00ad6a84d31}{AVLNode}}*\ \doxymbox{\hyperlink{struct_a_v_l_node_a3aec7ddbc8d05b12a38101cb59eb2013}{left}};\ \ }
+\DoxyCodeLine{00014\ \ \ \ \ \doxymbox{\hyperlink{struct_a_v_l_node_ac1c866ead4203e1dc2a8d00ad6a84d31}{AVLNode}}*\ \doxymbox{\hyperlink{struct_a_v_l_node_a8fc68b528d5e7ddf2b3a064b1958b285}{right}};\ }
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{struct_a_v_l_node_ae6425aa42fed2e005547e3a9a9ff7328}{height}};\ \ \ \ \ }
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00018\ \ \ \ \ \doxymbox{\hyperlink{struct_a_v_l_node_ac1c866ead4203e1dc2a8d00ad6a84d31}{AVLNode}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_event}{Event}}\&\ e);}
+\DoxyCodeLine{00019\ \ \ \ \ }
+\DoxyCodeLine{00021\ \ \ \ \ \doxymbox{\hyperlink{struct_a_v_l_node_a5b3f7cdff426ea2ac77da59399e6a386}{\string~AVLNode}}();}
+\DoxyCodeLine{00022\ \};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00029\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_a_v_l_tree_a0915d328ebed07e11087692f17d80827}{AVLTree}}\ \{}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00031\ \ \ \ \ \doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ root;\ }
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{int}\ getHeight(\doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ node)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{int}\ getBalanceFactor(\doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ node)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00035\ \ \ \ \ \doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ rotateRight(\doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ y);}
+\DoxyCodeLine{00036\ \ \ \ \ \doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ rotateLeft(\doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ x);}
+\DoxyCodeLine{00037\ \ \ \ \ \doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ insert(\doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ node,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_event}{Event}}\&\ e);}
+\DoxyCodeLine{00038\ \ \ \ \ \doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ minValueNode(\doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ node);}
+\DoxyCodeLine{00039\ \ \ \ \ \doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ remove(\doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ node,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_event}{Event}}\&\ e);}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{void}\ inorder(\doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ node)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{void}\ destroy(\doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}}*\ node);}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00045\ \ \ \ \ \doxymbox{\hyperlink{class_a_v_l_tree_a0915d328ebed07e11087692f17d80827}{AVLTree}}();}
+\DoxyCodeLine{00046\ \ \ \ \ }
+\DoxyCodeLine{00048\ \ \ \ \ \doxymbox{\hyperlink{class_a_v_l_tree_af4a1d1be1b6301ba59c6e101c6efc6ba}{\string~AVLTree}}();}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_a_v_l_tree_a7cac08ba868635667822af736da6f645}{ajouter}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_event}{Event}}\&\ e);}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_a_v_l_tree_aa2c4ffcf323ebda556cf44fbdb81ccc9}{supprimer}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_event}{Event}}\&\ e);}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_a_v_l_tree_a10ea7b43089d8b8beb287e2046955e78}{rechercherParDate}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_date}{Date}}\&\ d)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00069\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_a_v_l_tree_a0ca7c4fbbf10ee8660897e0a6076ac1b}{afficherTous}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00072\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_a_v_l_tree_a1d7a71f4ef4a8dc6d6956e2c264ab416}{estVide}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00078\ \ \ \ \ vector<Event>\ \doxymbox{\hyperlink{class_a_v_l_tree_a9b480ad20def41a55a5fcbc2b6de0a01}{toVector}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00079\ \};}
+
+\end{DoxyCode}

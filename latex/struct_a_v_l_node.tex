@@ -1,0 +1,44 @@
+\doxysection{AVLNode Struct Reference}
+\hypertarget{struct_a_v_l_node}{}\label{struct_a_v_l_node}\index{AVLNode@{AVLNode}}
+
+
+Nœud d\textquotesingle{}un Arbre Binaire de Recherche (AVL).  
+
+
+
+
+{\ttfamily \+\#include $<$AVLTree.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{struct_a_v_l_node_ac1c866ead4203e1dc2a8d00ad6a84d31}\label{struct_a_v_l_node_ac1c866ead4203e1dc2a8d00ad6a84d31} 
+{\bfseries AVLNode} (const \doxymbox{\hyperlink{class_event}{Event}} \&e)
+\begin{DoxyCompactList}\small\item\em Construit un nœud à partir d\textquotesingle{}un événement donné \end{DoxyCompactList}\item 
+\Hypertarget{struct_a_v_l_node_a5b3f7cdff426ea2ac77da59399e6a386}\label{struct_a_v_l_node_a5b3f7cdff426ea2ac77da59399e6a386} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+AVLNode} ()
+\begin{DoxyCompactList}\small\item\em Destructeur du nœud. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{struct_a_v_l_node_abc98380808ce557bee6943bafc3c60f8}\label{struct_a_v_l_node_abc98380808ce557bee6943bafc3c60f8} 
+\doxymbox{\hyperlink{class_event}{Event}} {\bfseries event}
+\begin{DoxyCompactList}\small\item\em L\textquotesingle{}événement stocké dans ce nœud. \end{DoxyCompactList}\item 
+\Hypertarget{struct_a_v_l_node_a3aec7ddbc8d05b12a38101cb59eb2013}\label{struct_a_v_l_node_a3aec7ddbc8d05b12a38101cb59eb2013} 
+\doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}} \texorpdfstring{$\ast$}{*} {\bfseries left}
+\begin{DoxyCompactList}\small\item\em Sous-\/arbre gauche (contenant les événements "{}plus petits"{}). \end{DoxyCompactList}\item 
+\Hypertarget{struct_a_v_l_node_a8fc68b528d5e7ddf2b3a064b1958b285}\label{struct_a_v_l_node_a8fc68b528d5e7ddf2b3a064b1958b285} 
+\doxymbox{\hyperlink{struct_a_v_l_node}{AVLNode}} \texorpdfstring{$\ast$}{*} {\bfseries right}
+\begin{DoxyCompactList}\small\item\em Sous-\/arbre droit (contenant les événements "{}plus grands"{}). \end{DoxyCompactList}\item 
+\Hypertarget{struct_a_v_l_node_ae6425aa42fed2e005547e3a9a9ff7328}\label{struct_a_v_l_node_ae6425aa42fed2e005547e3a9a9ff7328} 
+int {\bfseries height}
+\begin{DoxyCompactList}\small\item\em Hauteur du nœud (utilisé pour équilibrer l\textquotesingle{}arbre). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Nœud d\textquotesingle{}un Arbre Binaire de Recherche (AVL). 
+
+The documentation for this struct was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+AVLTree.\+h\item 
+AVLTree.\+cpp\end{DoxyCompactItemize}

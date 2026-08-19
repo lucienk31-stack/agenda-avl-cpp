@@ -1,0 +1,33 @@
+========================================
+       AGENDA PERSONNEL - EXPORT        
+========================================
+  Exporté le : 16/04/2026 a 13:11
+  Nombre total d'événements : 3
+========================================
+
+----------------------------------------
+  Evenement #1
+  Date       : 16/04/2026
+  Heure      : 13:30
+  Priorite   : HAUTE
+  Titre      : Soutenance Projet
+  Description: Soutenance devant un jury sur notre projet Agenda Personnel
+----------------------------------------
+  Evenement #2
+  Date       : 16/04/2026
+  Heure      : 20:30
+  Priorite   : HAUTE
+  Titre      : Hala Madrid
+  Description: Celebration de la victoire du Real Madrid face au FC Bayern
+----------------------------------------
+  Evenement #3
+  Date       : 13/07/2027
+  Heure      : 13:45
+  Priorite   : MOYENNE
+  Titre      : retour
+  Description: aller
+----------------------------------------
+
+========================================
+            FIN DE L'EXPORT             
+========================================

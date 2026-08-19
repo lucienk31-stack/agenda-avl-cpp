@@ -1,0 +1,154 @@
+\doxysection{Date Class Reference}
+\hypertarget{class_date}{}\label{class_date}\index{Date@{Date}}
+
+
+Représente une date (Jour, Mois, Année) et fournit des fonctions de validation.  
+
+
+
+
+{\ttfamily \+\#include $<$Date.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_date_a62a1d8918e671df596929725e0ce2f14}{Date}} (int j=12, int m=4, int a=2026)
+\begin{DoxyCompactList}\small\item\em Constructeur par défaut et paramétré. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_date_ae04addcaa8c3b2830d2635fc8a95fd7e}{Date}} (const string \&date\+Str)
+\begin{DoxyCompactList}\small\item\em Constructeur à partir d\textquotesingle{}une chaîne de caractères. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_date_a1b38f44aaa8c9035149b188be5650af4}{get\+Jour}} () const
+\item 
+int \doxymbox{\hyperlink{class_date_a72aade20bcf0954935efea32bee0b244}{get\+Mois}} () const
+\item 
+int \doxymbox{\hyperlink{class_date_a8ab72441def94864f14a6c7d37fc7880}{get\+Annee}} () const
+\item 
+\Hypertarget{class_date_a56469dbfb6a0c32326330796cb316881}\label{class_date_a56469dbfb6a0c32326330796cb316881} 
+bool {\bfseries operator$<$} (const \doxymbox{\hyperlink{class_date}{Date}} \&other) const
+\begin{DoxyCompactList}\small\item\em Trie par année, puis mois, puis jour. \end{DoxyCompactList}\item 
+\Hypertarget{class_date_a3b103cc8257d3055aedb519fff343503}\label{class_date_a3b103cc8257d3055aedb519fff343503} 
+bool {\bfseries operator==} (const \doxymbox{\hyperlink{class_date}{Date}} \&other) const
+\begin{DoxyCompactList}\small\item\em Vérifie si deux dates sont identiques. \end{DoxyCompactList}\item 
+\Hypertarget{class_date_ab2943ef426612046e084e2d885c5fed4}\label{class_date_ab2943ef426612046e084e2d885c5fed4} 
+bool {\bfseries operator$>$} (const \doxymbox{\hyperlink{class_date}{Date}} \&other) const
+\begin{DoxyCompactList}\small\item\em Vérifie si la date est strictement supérieure à l\textquotesingle{}autre. \end{DoxyCompactList}\item 
+string \doxymbox{\hyperlink{class_date_a37bc1608806b1985babffe19d4b73528}{to\+String}} () const
+\begin{DoxyCompactList}\small\item\em Convertit la date en format affichable. \end{DoxyCompactList}\item 
+\Hypertarget{class_date_ade4b469433b7966cc034cbcc6799233b}\label{class_date_ade4b469433b7966cc034cbcc6799233b} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Date} ()
+\begin{DoxyCompactList}\small\item\em Destructeur standard. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static bool \doxymbox{\hyperlink{class_date_a6cf67422b2e86ce74bf7fc66d1f29b7c}{est\+Valide}} (const string \&date\+Str)
+\begin{DoxyCompactList}\small\item\em Vérifie la validité d\textquotesingle{}une chaîne de date (format, nombre de jours, bissextiles). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Représente une date (Jour, Mois, Année) et fournit des fonctions de validation. 
+
+\label{doc-constructors}
+\Hypertarget{class_date_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_date_a62a1d8918e671df596929725e0ce2f14}\index{Date@{Date}!Date@{Date}}
+\index{Date@{Date}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{Date()}{Date()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_date_a62a1d8918e671df596929725e0ce2f14} 
+Date::\+\+Date (\begin{DoxyParamCaption}\item[{int}]{j}{ = {\ttfamily 12}, }\item[{int}]{m}{ = {\ttfamily 4}, }\item[{int}]{a}{ = {\ttfamily 2026}}\end{DoxyParamCaption})}
+
+
+
+Constructeur par défaut et paramétré. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em j} & Jour. \\
+\hline
+{\em m} & Mois. \\
+\hline
+{\em a} & Année. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_date_ae04addcaa8c3b2830d2635fc8a95fd7e}\index{Date@{Date}!Date@{Date}}
+\index{Date@{Date}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{Date()}{Date()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_date_ae04addcaa8c3b2830d2635fc8a95fd7e} 
+Date::\+\+Date (\begin{DoxyParamCaption}\item[{const string \&}]{date\+Str}{}\end{DoxyParamCaption})}
+
+
+
+Constructeur à partir d\textquotesingle{}une chaîne de caractères. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em date\+Str} & La chaîne de date au format "{}\+JJ/\+\+MM/\+\+AAAA"{}. \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_date_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_date_a6cf67422b2e86ce74bf7fc66d1f29b7c}\index{Date@{Date}!estValide@{estValide}}
+\index{estValide@{estValide}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{estValide()}{estValide()}}
+{\footnotesize\ttfamily \label{class_date_a6cf67422b2e86ce74bf7fc66d1f29b7c} 
+bool Date::\+est\+Valide (\begin{DoxyParamCaption}\item[{const string \&}]{date\+Str}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Vérifie la validité d\textquotesingle{}une chaîne de date (format, nombre de jours, bissextiles). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em date\+Str} & La chaîne à vérifier. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si la date est valide et bien formatée, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{class_date_a8ab72441def94864f14a6c7d37fc7880}\index{Date@{Date}!getAnnee@{getAnnee}}
+\index{getAnnee@{getAnnee}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{getAnnee()}{getAnnee()}}
+{\footnotesize\ttfamily \label{class_date_a8ab72441def94864f14a6c7d37fc7880} 
+int Date::\+get\+Annee (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+L\textquotesingle{}année 
+\end{DoxyReturn}
+\Hypertarget{class_date_a1b38f44aaa8c9035149b188be5650af4}\index{Date@{Date}!getJour@{getJour}}
+\index{getJour@{getJour}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{getJour()}{getJour()}}
+{\footnotesize\ttfamily \label{class_date_a1b38f44aaa8c9035149b188be5650af4} 
+int Date::\+get\+Jour (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+Le jour 
+\end{DoxyReturn}
+\Hypertarget{class_date_a72aade20bcf0954935efea32bee0b244}\index{Date@{Date}!getMois@{getMois}}
+\index{getMois@{getMois}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{getMois()}{getMois()}}
+{\footnotesize\ttfamily \label{class_date_a72aade20bcf0954935efea32bee0b244} 
+int Date::\+get\+Mois (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+Le mois 
+\end{DoxyReturn}
+\Hypertarget{class_date_a37bc1608806b1985babffe19d4b73528}\index{Date@{Date}!toString@{toString}}
+\index{toString@{toString}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{toString()}{toString()}}
+{\footnotesize\ttfamily \label{class_date_a37bc1608806b1985babffe19d4b73528} 
+string Date::\+to\+String (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Convertit la date en format affichable. 
+
+\begin{DoxyReturn}{Returns}
+Chaîne au format "{}\+JJ/\+\+MM/\+\+AAAA"{}. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+Date.\+h\item 
+Date.\+cpp\end{DoxyCompactItemize}

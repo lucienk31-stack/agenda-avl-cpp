@@ -1,0 +1,147 @@
+\doxysection{Event Class Reference}
+\hypertarget{class_event}{}\label{class_event}\index{Event@{Event}}
+
+
+Représente un événement unique dans l\textquotesingle{}agenda. Un événement est défini par sa date, heure, titre, description, et son niveau de priorité.  
+
+
+
+
+{\ttfamily \+\#include $<$Event.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_event_a20b8944b5970845c4627690f36110314}{Event}} (const \doxymbox{\hyperlink{class_date}{Date}} \&d=\doxymbox{\hyperlink{class_date}{Date}}(), int h=9, int m=0, int p=2, const string \&t="{}Nouvel evenement"{}, const string \&desc="{} "{})
+\begin{DoxyCompactList}\small\item\em Constructeur principal et par défaut d\textquotesingle{}un événement. \end{DoxyCompactList}\item 
+\Hypertarget{class_event_aafab65c6f5ea18f6d6f8318f1f1d6be0}\label{class_event_aafab65c6f5ea18f6d6f8318f1f1d6be0} 
+{\bfseries Event} (const \doxymbox{\hyperlink{class_event}{Event}} \&other)
+\begin{DoxyCompactList}\small\item\em Constructeur de copie. Copie les valeurs d\textquotesingle{}un autre événement. \end{DoxyCompactList}\item 
+\Hypertarget{class_event_a9217ebb8c51ef2a51b43edadab519aa6}\label{class_event_a9217ebb8c51ef2a51b43edadab519aa6} 
+\doxymbox{\hyperlink{class_event}{Event}} \& {\bfseries operator=} (const \doxymbox{\hyperlink{class_event}{Event}} \&other)
+\begin{DoxyCompactList}\small\item\em Opérateur d\textquotesingle{}affectation pour copier un événement. \end{DoxyCompactList}\item 
+\Hypertarget{class_event_a2f35d5b264abc38977c9b3150f0eaff5}\label{class_event_a2f35d5b264abc38977c9b3150f0eaff5} 
+bool {\bfseries operator$<$} (const \doxymbox{\hyperlink{class_event}{Event}} \&other) const
+\begin{DoxyCompactList}\small\item\em Vérifie si cet événement survient strictement avant un autre (basé sur la date, puis l\textquotesingle{}heure, puis la priorité). \end{DoxyCompactList}\item 
+\Hypertarget{class_event_a21077c25af7796f3ffccf04f7aa4b16f}\label{class_event_a21077c25af7796f3ffccf04f7aa4b16f} 
+bool {\bfseries operator$>$} (const \doxymbox{\hyperlink{class_event}{Event}} \&other) const
+\begin{DoxyCompactList}\small\item\em Vérifie si cet événement survient strictement après un autre. \end{DoxyCompactList}\item 
+\Hypertarget{class_event_a82c0c3bf9125bf3e59104171242930ae}\label{class_event_a82c0c3bf9125bf3e59104171242930ae} 
+bool {\bfseries operator==} (const \doxymbox{\hyperlink{class_event}{Event}} \&other) const
+\begin{DoxyCompactList}\small\item\em Vérifie si deux événements sont parfaitement identiques. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_date}{Date}} \doxymbox{\hyperlink{class_event_afb982ea390aa61ed05bd3c5e544071e1}{get\+Date}} () const
+\item 
+int \doxymbox{\hyperlink{class_event_a10a28780342b281146f72aa5ad4917aa}{get\+Heure}} () const
+\item 
+int \doxymbox{\hyperlink{class_event_af255cd94ed20da897661d36d45b4d0c7}{get\+Minute}} () const
+\item 
+int \doxymbox{\hyperlink{class_event_a134d3da92cc2ee4a9d38cace5c19ec24}{get\+Priorite}} () const
+\item 
+string \doxymbox{\hyperlink{class_event_a16a82a4ecfa283c0172fdd8d7d07d031}{get\+Titre}} () const
+\item 
+string \doxymbox{\hyperlink{class_event_a2d594c3ab8b454676e4537b9f8ba9a12}{get\+Description}} () const
+\item 
+\Hypertarget{class_event_aad33af72f0bf39c2ff25ec74eeec55a4}\label{class_event_aad33af72f0bf39c2ff25ec74eeec55a4} 
+void {\bfseries afficher} () const
+\begin{DoxyCompactList}\small\item\em Affiche proprement les données de cet événement sur la console. \end{DoxyCompactList}\item 
+\Hypertarget{class_event_a7704ec01ce91e673885792054214b3d2}\label{class_event_a7704ec01ce91e673885792054214b3d2} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Event} ()
+\begin{DoxyCompactList}\small\item\em Destructeur standard. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Représente un événement unique dans l\textquotesingle{}agenda. Un événement est défini par sa date, heure, titre, description, et son niveau de priorité. 
+
+\label{doc-constructors}
+\Hypertarget{class_event_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_event_a20b8944b5970845c4627690f36110314}\index{Event@{Event}!Event@{Event}}
+\index{Event@{Event}!Event@{Event}}
+\doxysubsubsection{\texorpdfstring{Event()}{Event()}}
+{\footnotesize\ttfamily \label{class_event_a20b8944b5970845c4627690f36110314} 
+Event::\+\+Event (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_date}{Date}} \&}]{d}{ = {\ttfamily \doxymbox{\hyperlink{class_date}{Date}}()}, }\item[{int}]{h}{ = {\ttfamily 9}, }\item[{int}]{m}{ = {\ttfamily 0}, }\item[{int}]{p}{ = {\ttfamily 2}, }\item[{const string \&}]{t}{ = {\ttfamily "{}Nouvel~evenement"{}}, }\item[{const string \&}]{desc}{ = {\ttfamily "{}~"{}}}\end{DoxyParamCaption})}
+
+
+
+Constructeur principal et par défaut d\textquotesingle{}un événement. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em d} & La date. \\
+\hline
+{\em h} & L\textquotesingle{}heure. \\
+\hline
+{\em m} & La minute. \\
+\hline
+{\em p} & La priorité. \\
+\hline
+{\em t} & Le titre. \\
+\hline
+{\em desc} & La description. \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_event_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_event_afb982ea390aa61ed05bd3c5e544071e1}\index{Event@{Event}!getDate@{getDate}}
+\index{getDate@{getDate}!Event@{Event}}
+\doxysubsubsection{\texorpdfstring{getDate()}{getDate()}}
+{\footnotesize\ttfamily \label{class_event_afb982ea390aa61ed05bd3c5e544071e1} 
+\doxymbox{\hyperlink{class_date}{Date}} Event::\+get\+Date (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+La date de l\textquotesingle{}événement 
+\end{DoxyReturn}
+\Hypertarget{class_event_a2d594c3ab8b454676e4537b9f8ba9a12}\index{Event@{Event}!getDescription@{getDescription}}
+\index{getDescription@{getDescription}!Event@{Event}}
+\doxysubsubsection{\texorpdfstring{getDescription()}{getDescription()}}
+{\footnotesize\ttfamily \label{class_event_a2d594c3ab8b454676e4537b9f8ba9a12} 
+string Event::\+get\+Description (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+La description 
+\end{DoxyReturn}
+\Hypertarget{class_event_a10a28780342b281146f72aa5ad4917aa}\index{Event@{Event}!getHeure@{getHeure}}
+\index{getHeure@{getHeure}!Event@{Event}}
+\doxysubsubsection{\texorpdfstring{getHeure()}{getHeure()}}
+{\footnotesize\ttfamily \label{class_event_a10a28780342b281146f72aa5ad4917aa} 
+int Event::\+get\+Heure (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+L\textquotesingle{}heure (0-\/23) 
+\end{DoxyReturn}
+\Hypertarget{class_event_af255cd94ed20da897661d36d45b4d0c7}\index{Event@{Event}!getMinute@{getMinute}}
+\index{getMinute@{getMinute}!Event@{Event}}
+\doxysubsubsection{\texorpdfstring{getMinute()}{getMinute()}}
+{\footnotesize\ttfamily \label{class_event_af255cd94ed20da897661d36d45b4d0c7} 
+int Event::\+get\+Minute (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+La minute (0-\/59) 
+\end{DoxyReturn}
+\Hypertarget{class_event_a134d3da92cc2ee4a9d38cace5c19ec24}\index{Event@{Event}!getPriorite@{getPriorite}}
+\index{getPriorite@{getPriorite}!Event@{Event}}
+\doxysubsubsection{\texorpdfstring{getPriorite()}{getPriorite()}}
+{\footnotesize\ttfamily \label{class_event_a134d3da92cc2ee4a9d38cace5c19ec24} 
+int Event::\+get\+Priorite (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+La priorité (1:\+Haute, 2:\+Moy, 3:\+Basse) 
+\end{DoxyReturn}
+\Hypertarget{class_event_a16a82a4ecfa283c0172fdd8d7d07d031}\index{Event@{Event}!getTitre@{getTitre}}
+\index{getTitre@{getTitre}!Event@{Event}}
+\doxysubsubsection{\texorpdfstring{getTitre()}{getTitre()}}
+{\footnotesize\ttfamily \label{class_event_a16a82a4ecfa283c0172fdd8d7d07d031} 
+string Event::\+get\+Titre (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+Le titre 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+Event.\+h\item 
+Event.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,38 @@
+\doxysection{Date.\+h}
+\hypertarget{_date_8h_source}{}\label{_date_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_date_a62a1d8918e671df596929725e0ce2f14}{Date}}\ \{}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordtype}{int}\ jour;\ \ \ }
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keywordtype}{int}\ mois;\ \ \ }
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{int}\ annee;\ \ }
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00023\ \ \ \ \ \doxymbox{\hyperlink{class_date_a62a1d8918e671df596929725e0ce2f14}{Date}}(\textcolor{keywordtype}{int}\ j\ =\ 12,\ \textcolor{keywordtype}{int}\ m\ =\ 4,\ \textcolor{keywordtype}{int}\ a\ =\ 2026);}
+\DoxyCodeLine{00024\ \ \ \ \ }
+\DoxyCodeLine{00029\ \ \ \ \ \doxymbox{\hyperlink{class_date_a62a1d8918e671df596929725e0ce2f14}{Date}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ dateStr);}
+\DoxyCodeLine{00030\ \ \ \ \ }
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_date_a6cf67422b2e86ce74bf7fc66d1f29b7c}{estValide}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ dateStr);}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{comment}{//\ Getters}}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_date_a1b38f44aaa8c9035149b188be5650af4}{getJour}}()\ \textcolor{keyword}{const};\ \ \ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_date_a72aade20bcf0954935efea32bee0b244}{getMois}}()\ \textcolor{keyword}{const};\ \ \ }
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_date_a8ab72441def94864f14a6c7d37fc7880}{getAnnee}}()\ \textcolor{keyword}{const};\ \ }
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{comment}{//\ Opérateurs\ relationnels\ pour\ le\ tri}}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{comment}{//\ Opérateurs\ relationnels\ pour\ le\ tri}}
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_date_a56469dbfb6a0c32326330796cb316881}{operator<}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_date_a62a1d8918e671df596929725e0ce2f14}{Date}}\&\ other)\ \textcolor{keyword}{const};\ \ }
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_date_a3b103cc8257d3055aedb519fff343503}{operator==}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_date_a62a1d8918e671df596929725e0ce2f14}{Date}}\&\ other)\ \textcolor{keyword}{const};\ }
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_date_ab2943ef426612046e084e2d885c5fed4}{operator>}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_date_a62a1d8918e671df596929725e0ce2f14}{Date}}\&\ other)\ \textcolor{keyword}{const};\ \ }
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keywordtype}{string}\ \doxymbox{\hyperlink{class_date_a37bc1608806b1985babffe19d4b73528}{toString}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00056\ \ \ \ \ \doxymbox{\hyperlink{class_date_ade4b469433b7966cc034cbcc6799233b}{\string~Date}}();}
+\DoxyCodeLine{00057\ \};}
+
+\end{DoxyCode}

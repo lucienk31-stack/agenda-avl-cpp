@@ -1,0 +1,108 @@
+\doxysection{Linked\+List Class Reference}
+\hypertarget{class_linked_list}{}\label{class_linked_list}\index{LinkedList@{LinkedList}}
+
+
+Structure de données de Liste Doublement Chaînée pour stocker des événements.  
+
+
+
+
+{\ttfamily \+\#include $<$Linked\+List.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_linked_list_afe7f78983e173f8018927cf2ad11a5aa}\label{class_linked_list_afe7f78983e173f8018927cf2ad11a5aa} 
+{\bfseries Linked\+List} ()
+\begin{DoxyCompactList}\small\item\em Initialise une liste vide. \end{DoxyCompactList}\item 
+\Hypertarget{class_linked_list_a35811ed58ff0d8d9cc9b309b8d8f5111}\label{class_linked_list_a35811ed58ff0d8d9cc9b309b8d8f5111} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Linked\+List} ()
+\begin{DoxyCompactList}\small\item\em Détruit la liste et libère la mémoire de tous les maillons. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_linked_list_a5ca7e6245d38d9aeb7a5c0f5d95be0c6}{ajouter}} (const \doxymbox{\hyperlink{class_event}{Event}} \&e)
+\begin{DoxyCompactList}\small\item\em Ajoute un événement en fin de liste. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_linked_list_a693d83f9e64c4f6cb2f8b1abb52d4449}{supprimer}} (const \doxymbox{\hyperlink{class_event}{Event}} \&e)
+\begin{DoxyCompactList}\small\item\em Supprime la première occurrence d\textquotesingle{}un événement donné de la liste. \end{DoxyCompactList}\item 
+\Hypertarget{class_linked_list_a4bb671142b88b0b5f3fa5ee60a5b0b4c}\label{class_linked_list_a4bb671142b88b0b5f3fa5ee60a5b0b4c} 
+void {\bfseries afficher\+Tous} () const
+\begin{DoxyCompactList}\small\item\em Affiche tous les événements de la liste dans l\textquotesingle{}ordre de la tête vers la queue. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_linked_list_a4923a56bb1af8ddf56eb3b40f03e1203}{est\+Vide}} () const
+\item 
+int \doxymbox{\hyperlink{class_linked_list_aad589ec457ed662a394d89f6a7393f32}{get\+Size}} () const
+\item 
+vector$<$ \doxymbox{\hyperlink{class_event}{Event}} $>$ \doxymbox{\hyperlink{class_linked_list_a8286467f25cccfe91a1ca30e1c85c4d5}{to\+Vector}} () const
+\begin{DoxyCompactList}\small\item\em Convertit la liste en vecteur. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Structure de données de Liste Doublement Chaînée pour stocker des événements. 
+
+\label{doc-func-members}
+\Hypertarget{class_linked_list_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_linked_list_a5ca7e6245d38d9aeb7a5c0f5d95be0c6}\index{LinkedList@{LinkedList}!ajouter@{ajouter}}
+\index{ajouter@{ajouter}!LinkedList@{LinkedList}}
+\doxysubsubsection{\texorpdfstring{ajouter()}{ajouter()}}
+{\footnotesize\ttfamily \label{class_linked_list_a5ca7e6245d38d9aeb7a5c0f5d95be0c6} 
+void Linked\+List::\+ajouter (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_event}{Event}} \&}]{e}{}\end{DoxyParamCaption})}
+
+
+
+Ajoute un événement en fin de liste. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em e} & L\textquotesingle{}événement à ajouter. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_linked_list_a4923a56bb1af8ddf56eb3b40f03e1203}\index{LinkedList@{LinkedList}!estVide@{estVide}}
+\index{estVide@{estVide}!LinkedList@{LinkedList}}
+\doxysubsubsection{\texorpdfstring{estVide()}{estVide()}}
+{\footnotesize\ttfamily \label{class_linked_list_a4923a56bb1af8ddf56eb3b40f03e1203} 
+bool Linked\+List::\+est\+Vide (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+true si la liste est vide, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{class_linked_list_aad589ec457ed662a394d89f6a7393f32}\index{LinkedList@{LinkedList}!getSize@{getSize}}
+\index{getSize@{getSize}!LinkedList@{LinkedList}}
+\doxysubsubsection{\texorpdfstring{getSize()}{getSize()}}
+{\footnotesize\ttfamily \label{class_linked_list_aad589ec457ed662a394d89f6a7393f32} 
+int Linked\+List::\+get\+Size (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Returns}
+Le nombre d\textquotesingle{}éléments actuellement dans la liste. 
+\end{DoxyReturn}
+\Hypertarget{class_linked_list_a693d83f9e64c4f6cb2f8b1abb52d4449}\index{LinkedList@{LinkedList}!supprimer@{supprimer}}
+\index{supprimer@{supprimer}!LinkedList@{LinkedList}}
+\doxysubsubsection{\texorpdfstring{supprimer()}{supprimer()}}
+{\footnotesize\ttfamily \label{class_linked_list_a693d83f9e64c4f6cb2f8b1abb52d4449} 
+void Linked\+List::\+supprimer (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_event}{Event}} \&}]{e}{}\end{DoxyParamCaption})}
+
+
+
+Supprime la première occurrence d\textquotesingle{}un événement donné de la liste. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em e} & L\textquotesingle{}événement à supprimer. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_linked_list_a8286467f25cccfe91a1ca30e1c85c4d5}\index{LinkedList@{LinkedList}!toVector@{toVector}}
+\index{toVector@{toVector}!LinkedList@{LinkedList}}
+\doxysubsubsection{\texorpdfstring{toVector()}{toVector()}}
+{\footnotesize\ttfamily \label{class_linked_list_a8286467f25cccfe91a1ca30e1c85c4d5} 
+vector$<$ \doxymbox{\hyperlink{class_event}{Event}} $>$ Linked\+List::\+to\+Vector (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Convertit la liste en vecteur. 
+
+\begin{DoxyReturn}{Returns}
+Un std::\+vector contenant tous les événements dans l\textquotesingle{}ordre de la liste. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+Linked\+List.\+h\item 
+Linked\+List.\+cpp\end{DoxyCompactItemize}
